@@ -53,7 +53,3 @@ Power-Plant-Energy-Prediction/
 └── README.md
 ```
 
-## Author
-Ankush Kumar
-
-Aspiring Data Analyst | Machine Learning | Deep Learning
